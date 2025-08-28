@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">RecyclerVeiw24</string>
+    <string name="Name_product">Nameproduct</string>
+    <string name="name_product">nameproduct</string>
+    <string name="product_dascription">Product_dascription</string>
+    <string name="status">status</string>
+    <string name="price">price</string>
+    <string name="product_detail">product_detail</string>
+</resources>
